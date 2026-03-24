@@ -1,0 +1,36 @@
+.filterbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  align-items: center;
+  padding: 1rem 5%;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+.cats { display: flex; flex-wrap: wrap; gap: 0.5rem; flex: 1; }
+
+.cats button {
+  background: #f0f0f0;
+  border: none;
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  text-transform: capitalize;
+  transition: all 0.2s;
+}
+
+.cats button.active, .cats button:hover {
+  background: #111;
+  color: white;
+}
+
+.filterbar select {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  cursor: pointer;
+  outline: none;
+}
